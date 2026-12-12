@@ -1,3 +1,24 @@
+/* FONT Barlow Condensed PARA TEXTOS GRANDES EM MAIUSCULOS */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&display=swap');
+
+/* FONT INTER PARA TEXTOS MENORES */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.texto-pequeno {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.texto-grande {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+
 header .nav-link {
     color: #FFFFFF !important;
 }
@@ -6,12 +27,7 @@ header .nav-link:hover {
     color: #B4F06E !important;
 }
 
-.button-aula:hover {
-    background-color: #B4F06E !important;
-}
-
 /* botão toggle menu header */
-
 .button-header {
     background-color: #84D63A !important;
 }
@@ -20,12 +36,28 @@ header .nav-link:hover {
     background-color: #B4F06E !important;
 }
 
-
 /* MAIN */
 
 main .btn-outline-success:hover {
     background-color: #84D63A !important;
     color: #000000 !important;
+}
+
+/* coloração e hovers dos botões da main*/
+.button-aula {
+    outline: #84D63A solid;
+}
+.button-aula:hover {
+    background-color: #000000 !important;
+    color: #84D63A !important;
+}
+.btn-plano {
+    color: #84D63A !important;
+    outline: #84D63A solid;
+}
+.btn-plano:hover {
+    color: #000000 !important;
+    background-color: #84D63A !important;
 }
 
 /* ajusta imagem da academia na main conforme tamanho da tela*/
@@ -39,7 +71,7 @@ main .btn-outline-success:hover {
 }
 
 main .img-fabrica {
-    border-color: #84D63A !important;
+    outline: #84D63A solid !important;
 }
 
 
