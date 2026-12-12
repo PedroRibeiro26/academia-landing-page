@@ -20,6 +20,30 @@ header .nav-link:hover {
     background-color: #B4F06E !important;
 }
 
+
+/* MAIN */
+
+main .btn-outline-success:hover {
+    background-color: #84D63A !important;
+    color: #000000 !important;
+}
+
+/* ajusta imagem da academia na main conforme tamanho da tela*/
+.img-fabrica {
+  width: 100%;
+}
+@media (min-width: 992px) {
+  .img-fabrica {
+    width: 75%;
+  }
+}
+
+main .img-fabrica {
+    border-color: #84D63A !important;
+}
+
+
+/* FOOTER */
 footer ul li{
     list-style: none;
 }
