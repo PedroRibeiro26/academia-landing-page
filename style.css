@@ -1,0 +1,29 @@
+header .nav-link {
+    color: #FFFFFF !important;
+}
+
+header .nav-link:hover {
+    color: #B4F06E !important;
+}
+
+.button-aula:hover {
+    background-color: #B4F06E !important;
+}
+
+/* botão toggle menu header */
+
+.button-header {
+    background-color: #84D63A !important;
+}
+
+.button-header:hover {
+    background-color: #B4F06E !important;
+}
+
+footer ul li{
+    list-style: none;
+}
+
+footer a {
+    text-decoration: none;
+}
