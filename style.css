@@ -2,6 +2,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100..900;1,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Outfit:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
+html {
+    scroll-padding-top: 90px;
+}
+
 .texto-pequeno {
     font-family: "Inter", sans-serif;
     font-optical-sizing: auto;
@@ -72,8 +76,8 @@ main .img-fabrica {
 /* SECTION CARDS PLANOS*/
 
 .card-plano {
-    background-color: #83d63a25;
-    border: 1px solid #84D63A;
+    background-color: #14180F;
+    border: 1px solid #2A3022;
 }
 
 .btn-plano-inv {
@@ -84,6 +88,26 @@ main .img-fabrica {
 .btn-plano-inv:hover {
     background-color: #ffffff !important;
     color: #000000 !important;
+}
+
+/* SECTION CONTATO E MAPA */
+.mapa-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.mapa-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}  
+
+#contato .bg-black {
+    border: 1px solid #2A3022;
 }
 
 /* FOOTER */

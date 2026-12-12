@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Academia Fábrica</title>
+    <link rel="shortcut icon" href="assets/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
@@ -13,6 +14,7 @@
             <nav class="container navbar navbar-expand-lg">
                 <div class="container-fluid">
                     <a class="navbar-brand fw-bold texto-grande" href="index.html">
+                        <img src="assets/logo.jpg" alt="logo academia fábrica" width="40" class="me-2">
                             <span style="color: white;">ACADEMIA <span style="color: #84D63A;">FÁBRICA</span></span>
                         </a>
 
@@ -28,13 +30,10 @@
                         <div class="d-flex align-items-center text-light ms-auto gap-4 texto-pequeno">
                              <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-3">
                                 <li class="nav-item">
-                                    <a class="nav-link" href="#">Plano Mensal</a>
+                                    <a class="nav-link" href="#planos">Planos</a>
                                 </li>
                                 <li class="nav-item">
-                                    <a class="nav-link" href="#">Aula experimental</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#">Onde estamos</a>
+                                    <a class="nav-link" href="#contato">Onde estamos</a>
                                 </li>
                             </ul>
                         </div>
@@ -55,8 +54,8 @@
                         <p class="texto-pequeno mt-4" style="color: #A8AFA2;">Venha conhecer a Fábrica. Estrutura completa, professores por perto e um plano que cabe no seu bolso.</p>
                     </div>
                     <div class="d-flex mt-5 gap-4 flex-wrap texto-grande">
-                        <button class="btn button-aula fw-bold" style="background-color: #84D63A;">MARCAR AULA EXPERIMENTAL</button>
-                        <button class="btn btn-plano fw-bold">VER PLANO MENSAL</button>
+                        <a class="btn button-aula fw-bold" style="background-color: #84D63A;" target="_blank" rel="noopener" href="https://wa.me/5551999999999?text=Ol%C3%A1%2C%20gostaria%20de%20marcar%20uma%20aula%20experimental%2C%20quais%20hor%C3%A1rios%20est%C3%A3o%20dispon%C3%ADveis%3F">MARCAR AULA EXPERIMENTAL</a>
+                        <a class="btn btn-plano fw-bold" href="#planos">VER PLANOS</a>
                     </div>
                 </div>
 
@@ -69,33 +68,33 @@
     </main>
 
      <!-- SECTION FAIXA DIFERENCIAIS  -->
-    <section class="p-5" style="background-color: #83d63a38;">
+    <section class="p-5" style="background-color: #14180F;">
         <div class="container">
             <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 text-center">
                 <div class="col">
                     <h3 class="fw-bold texto-grande" style="color: #84D63A;">MUSCULAÇÃO</h3>
-                    <p class="texto-pequeno" style="color: #A8AFA2;">Aparelhos para todos os níveis</p>
+                    <p class="texto-pequeno" style="color: #A8AFA2;">Aparelhos para todos <br> os níveis</p>
                 </div>
 
                 <div class="col">
                     <h3 class="fw-bold texto-grande" style="color: #84D63A;">PROFESSORES</h3>
-                    <p class="texto-pequeno" style="color: #A8AFA2;">Acompanhamento profissional no salão</p>
+                    <p class="texto-pequeno" style="color: #A8AFA2;">Acompanhamento profissional <br> no salão</p>
                 </div>
 
                 <div class="col">
                     <h3 class="fw-bold texto-grande" style="color: #84D63A;">HORÁRIO AMPLO</h3>
-                    <p class="texto-pequeno" style="color: #A8AFA2;">SEG À SEX - 06h às 23h <br> SAB - 09h ÀS 16h <br> FERIADOS - 09h - 13h</p>
+                    <p class="texto-pequeno" style="color: #A8AFA2;">SEG À SEX - 00h às 00h <br> SAB - 00h ÀS 00h</p>
                 </div>
 
                 <div class="col">
                     <h3 class="fw-bold texto-grande" style="color: #84D63A;">PLANO DEFINITIVO</h3>
-                    <p class="texto-pequeno" style="color: #A8AFA2;">Sem taxas <br> 1ª avaliação gratuita</p>
+                    <p class="texto-pequeno" style="color: #A8AFA2;">1ª avaliação gratuita <br> Sem taxas</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="py-5">
+    <section id="planos" class="py-5">
         <div class="container">
             <div class="text-center">
                 <h2 class="text-light fw-bold texto-grande">ESCOLHA SEU <span style="color: #84D63A;">PLANO</span></h2>
@@ -105,29 +104,22 @@
                 <div class="col">
                     <div class="d-flex flex-column text-start rounded-3 card-plano p-4">
                         <h4 class="fw-bold texto-grande text-light mb-3">MENSAL</h4>
-                        <h2 class="fw-bold texto-grande text-light">R$ 79,90<i style="font-size: small; color: #A8AFA2;">/mês</i></h2    >
+                        <h2 class="fw-bold texto-grande text-light">R$ 00,00<i style="font-size: small; color: #A8AFA2;">/mês</i></h2    >
                         <ul class="list-unstyled texto-pequeno mb-5" style="color: #A8AFA2;">
                             <li>
-                                <i class="bi bi-check-lg">
-
-                                </i> 
-                                Avaliação inicial
+                                <i class="bi bi-check-lg"> Avaliação inicial</i>
                             </li>
-                            <li>
-                                <i class="bi bi-check-lg">
 
-                                </i> 
-                                Sem taxas
+                            <li>
+                                <i class="bi bi-check-lg"> Sem fidelidade</i>             
                             </li>
+                            
                             <li>
-                                <i class="bi bi-check-lg">
-
-                                </i> 
-                                Sem fidelidade
+                                <i class="bi bi-check-lg">Sem taxas</i>
                             </li>
                         </ul>
                         <div class="d-flex justify-content-center">
-                            <a class="btn btn-plano fw-bold w-75" href="#">QUERO ESTE</a>
+                            <a class="btn btn-plano fw-bold w-75" target="_blank" rel="noopener" href="https://wa.me/5551999999999?text=Ol%C3%A1%2C%20gostaria%20de%20contratar%20o%20plano%20mensal.">QUERO ESTE</a>
                         </div>
                     </div>
                 </div>
@@ -138,47 +130,90 @@
                             MAIS ESCOLHIDO
                         </span>
                         <h4 class="fw-bold texto-grande text-black mb-3">TRIMESTRAL</h4>
-                        <h2 class="fw-bold texto-grande text-black">R$ 209,90<i style="font-size: small;"> 69,97/mês</i></h2    >
+                        <h2 class="fw-bold texto-grande text-black">R$ 000,00<i style="font-size: small;"> 00,00/mês</i></h2    >
                         <ul class="list-unstyled texto-pequeno mb-5 text-black">
                             <li>
-                                <i class="bi bi-check-lg"></i> 
-                                Preço mensal reduzido
+                                <i class="bi bi-check-lg"> Preço mensal reduzido</i>
                             </li>
+
                             <li>
-                                <i class="bi bi-check-lg"></i> 
-                                Sem taxas
+                                <i class="bi bi-check-lg"> Foco no projeto</i>
                             </li>
+
                             <li>
-                                <i class="bi bi-check-lg"></i> 
-                                Foco no projeto
+                                <i class="bi bi-check-lg"> Sem taxas</i>
                             </li>
                         </ul>
                         <div class="d-flex justify-content-center">
-                            <a class="btn btn-plano-inv fw-bold w-75" href="#">QUERO ESTE</a>
+                            <a class="btn btn-plano-inv fw-bold w-75" target="_blank" rel="noopener" href="https://wa.me/5551999999999?text=Ol%C3%A1%2C%20gostaria%20de%20contratar%20o%20plano%20trimestral.">QUERO ESTE</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="col">
                     <div class="d-flex flex-column text-start rounded-3 card-plano p-4">
-                        <h4 class="fw-bold texto-grande text-light mb-3">MENSAL</h4>
-                        <h2 class="fw-bold texto-grande text-light">R$ 718,90<i style="font-size: small; color: #A8AFA2;"> 59,90/mês</i></h2    >
+                        <h4 class="fw-bold texto-grande text-light mb-3">ANUAL</h4>
+                        <h2 class="fw-bold texto-grande text-light">R$ 000,00<i style="font-size: small; color: #A8AFA2;"> 00,00/mês</i></h2    >
                         <ul class="list-unstyled texto-pequeno mb-5" style="color: #A8AFA2;">
                             <li>
-                                <i class="bi bi-check-lg"></i> 
-                                Preço mensal muito reduzido
+                                <i class="bi bi-check-lg"> Preço mensal muito reduzido</i> 
                             </li>
+
                             <li>
-                                <i class="bi bi-check-lg"></i> 
-                                Sem taxas
+                                <i class="bi bi-check-lg"> Foco total em você</i> 
                             </li>
+
                             <li>
-                                <i class="bi bi-check-lg"></i> 
-                                Foco total em você
+                                <i class="bi bi-check-lg"> Sem taxas</i>
                             </li>
                         </ul>
                         <div class="d-flex justify-content-center">
-                            <a class="btn btn-plano fw-bold w-75" href="#">QUERO ESTE</a>
+                            <a class="btn btn-plano fw-bold w-75" target="_blank" rel="noopener" href="https://wa.me/5551999999999?text=Ol%C3%A1%2C%20gostaria%20de%20contratar%20o%20plano%20anual.">QUERO ESTE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5 mt-5" style="background-color: #14180F;">
+        <div class="container">
+            <div class="row g-4">
+
+                    <div class="col-12 col-lg-6">
+                        <h2 class="fw-bold texto-grande text-light">FALE COM A GENTE</h2>
+                        <p class="fw-semibold texto-pequeno" style="color: #A8AFA2;">Quer marcar sua aula experimental? ...</p>
+                        <div class="col d-flex p-3 bg-black rounded-4">
+                            <div class="d-flex flex-column text-light gap-3">
+                                <i class="bi bi-whatsapp"> 55 51 9 91234-1234</i>
+
+                                <i class="bi bi-telephone"> 55 51 1234-1234</i>
+
+                                <i class="bi bi-envelope"> email@seuemail.com</i>
+
+                                <i class="bi bi-instagram"> @SeuInstagram</i>
+                                
+                                <i class="bi bi-geo-alt"> [SEU ENDEREÇO], Restinga, Porto Alegre – RS</i>
+
+                                <div class="mt-3">
+                                    <p class="texto-grande" style="color: #84D63A;">HORÁRIO</p>
+                                    <p>Seg a sex: 00h às 00h <br>
+                                    Sábado: 00h às 00h <br>
+                                    Feriados: 00h às 00h</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-lg-6">
+                        <div class="mapa-wrapper rounded-3 overflow-hidden">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d512.8272083141015!2d-51.14066516842541!3d-30.154947036472247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95199b1cb516eb05%3A0x18c7905c487fe287!2sAcademia%20F%C3%A1brica!5e0!3m2!1spt-BR!2sbr!4v1797101784984!5m2!1spt-BR!2sbr"
+                                style="border:0;"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin">
+                            </iframe>
                         </div>
                     </div>
                 </div>
@@ -187,20 +222,17 @@
     </section>
 
     <footer class="border-top border-dark mb-5">
-        <div class="container">
+        <div class="container text-center">
             <div class="mt-5 mb-4">
                 <a class="navbar-brand fw-bold texto-grande" href="index.html">
-                        <span style="color: white;">ACADEMIA <span style="color: #84D63A;">FÁBRICA</span></span>
-                    </a>
+                    <span style="color: white;">ACADEMIA <span style="color: #84D63A;">FÁBRICA</span></span>
+                </a>
             </div>
-            <div class="row row-cols-1 row-cols-md-3 g-3 texto-pequeno">
+            <div class="row row-cols-1 row-cols-md-2 g-4 justify-content-center texto-pequeno">
 
                 <div class="col">
                     <h3 class="text-light">Sobre</h3>
-                    <ul>
-                        <li>
-                            <a href="#">Sobre a Fábrica</a>
-                        </li>
+                    <ul class="list-unstyled p-0">
                         <li>
                             <a href="#">Corporativo</a>
                         </li>
@@ -210,38 +242,25 @@
                         <li>
                             <a href="#">Contato</a>
                         </li>
-                        <li>
-                            <a href="#">FAQ</a>
-                        </li>
-                    </ul>
-                </div>
-
-
-                <div class="col">
-                    <h3 class="text-light">Políticas e Documentos</h3>
-                    <ul>
-                        <li>
-                            <a href="#">Política de Privacidade</a>
-                        </li>
-                        <li>
-                            <a href="#">Política de Cookies</a>
-                        </li>
-                        <li>
-                            <a href="#">Política de Segurança da Informação</a>
-                        </li>
                     </ul>
                 </div>
 
                 <div class="col">
                     <h3 class="text-light mb-3">Redes Sociais</h3>
-                    <a class="btn btn-primary me-2" href="#"><i class="bi bi-facebook"></i></a>
-                    <a class="btn btn-secondary text-light me-2" href="#"><i class="bi bi-instagram"></i></a>
-                    <a class="btn btn-success text-light me-2" href="#"><i class="bi bi-whatsapp"></i></a>
-                    <a class="btn btn-danger text-light" href="#"><i class="bi bi-youtube"></i></a>
+                    <a class="btn btn-plano me-2" href="#"><i class="bi bi-facebook"></i></a>
+                    <a class="btn btn-plano me-2" href="#"><i class="bi bi-instagram"></i></a>
+                    <a class="btn btn-plano me-2" href="#"><i class="bi bi-whatsapp"></i></a>
+                    <a class="btn btn-plano" href="#"><i class="bi bi-youtube"></i></a>
                 </div>
             </div>
+            
+            <div class="border-top border-dark mt-5 pt-4 pb-2 text-center texto-pequeno" style="color: #A8AFA2; font-size: 14px;">
+                <p class="mb-1">
+                    &copy; 2026 <span class="texto-grande" style="color: white; font-size: 18px;">ACADEMIA <span style="color: #84D63A;">FÁBRICA</span></span>. Todos os direitos reservados.
+                </p>
+                <p class="mb-0" style="font-size: 13px;">Restinga, Porto Alegre – RS</p>
+            </div>
         </div>
-
     </footer>
 
 
