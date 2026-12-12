@@ -10,7 +10,7 @@
 </head>
 <body class="bg-black">
     <header class="sticky-top border-bottom bg-black border-dark">
-            <nav class="container navbar navbar-expand-lg sticky-top">
+            <nav class="container navbar navbar-expand-lg">
                 <div class="container-fluid">
                     <a class="navbar-brand fw-bold texto-grande" href="index.html">
                             <span style="color: white;">ACADEMIA <span style="color: #84D63A;">FÁBRICA</span></span>
@@ -45,29 +45,26 @@
 
     <main class="m-5">
         <div class="container">
-            <div class="container-fluid">
-
-                <!-- SECTION PRINCIPAL  -->
-                <section class="row g-4">
-                    <!-- caixa dos textos -->
-                    <div class="col-12 col-lg-5 d-flex flex-column">
-                        <div>
-                            <span class="fw-semibold texto-grande" style="color: #84D63A;">FÁBRICA - RESTINGA, PORTO ALEGRE</span>
-                            <h1 class="fw-bold text-light mt-4 texto-grande">TREINO DE VERDADE. <span style="color: #84D63A;">RESULTADO QUE APARECE.</span></h1>
-                            <p class="texto-pequeno mt-4" style="color: #A8AFA2;">Venha conhecer a Fábrica. Estrutura completa, professores por perto e um plano que cabe no seu bolso.</p>
-                        </div>
-                        <div class="d-flex mt-5 gap-4 flex-wrap texto-grande">
-                            <button class="btn button-aula fw-bold" style="background-color: #84D63A;">MARCAR AULA EXPERIMENTAL</button>
-                            <button class="btn btn-plano fw-bold">VER PLANO MENSAL</button>
-                        </div>
+            <!-- SECTION PRINCIPAL  -->
+            <section class="row g-4">
+                <!-- caixa dos textos -->
+                <div class="col-12 col-lg-5 d-flex flex-column">
+                    <div>
+                        <span class="fw-semibold texto-grande" style="color: #84D63A;">FÁBRICA - RESTINGA, PORTO ALEGRE</span>
+                        <h1 class="fw-bold text-light mt-4 texto-grande">TREINO DE VERDADE. <span style="color: #84D63A;">RESULTADO QUE APARECE.</span></h1>
+                        <p class="texto-pequeno mt-4" style="color: #A8AFA2;">Venha conhecer a Fábrica. Estrutura completa, professores por perto e um plano que cabe no seu bolso.</p>
                     </div>
-
-                    <!-- imagem -->
-                    <div class="col-12 col-lg-6 ms-lg-auto">
-                        <img class="img-fabrica rounded-5" src="assets/academia.jpg" alt="Academia Fábrica por dentro">
+                    <div class="d-flex mt-5 gap-4 flex-wrap texto-grande">
+                        <button class="btn button-aula fw-bold" style="background-color: #84D63A;">MARCAR AULA EXPERIMENTAL</button>
+                        <button class="btn btn-plano fw-bold">VER PLANO MENSAL</button>
                     </div>
-                </section>
-            </div>
+                </div>
+
+                <!-- imagem -->
+                <div class="col-12 col-lg-6 ms-lg-auto">
+                    <img class="img-fabrica rounded-5" src="assets/academia.jpg" alt="Academia Fábrica por dentro">
+                </div>
+            </section>
         </div>
     </main>
 
@@ -98,62 +95,149 @@
         </div>
     </section>
 
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="text-light fw-bold texto-grande">ESCOLHA SEU <span style="color: #84D63A;">PLANO</span></h2>
+                <p class="texto-pequeno mb-5" style="color: #A8AFA2;">Sem letra miúda. Comece hoje.</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="d-flex flex-column text-start rounded-3 card-plano p-4">
+                        <h4 class="fw-bold texto-grande text-light mb-3">MENSAL</h4>
+                        <h2 class="fw-bold texto-grande text-light">R$ 79,90<i style="font-size: small; color: #A8AFA2;">/mês</i></h2    >
+                        <ul class="list-unstyled texto-pequeno mb-5" style="color: #A8AFA2;">
+                            <li>
+                                <i class="bi bi-check-lg">
+
+                                </i> 
+                                Avaliação inicial
+                            </li>
+                            <li>
+                                <i class="bi bi-check-lg">
+
+                                </i> 
+                                Sem taxas
+                            </li>
+                            <li>
+                                <i class="bi bi-check-lg">
+
+                                </i> 
+                                Sem fidelidade
+                            </li>
+                        </ul>
+                        <div class="d-flex justify-content-center">
+                            <a class="btn btn-plano fw-bold w-75" href="#">QUERO ESTE</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="position-relative d-flex flex-column text-start rounded-3 p-4 h-100" style="background-color: #84D63A;">
+                        <span class="selo-escolhido position-absolute top-0 start-0 translate-middle-y ms-4 bg-black rounded-pill px-3 py-1 fw-semibold texto-pequeno" style="color: #84D63A; border: 2px solid #84D63A;">
+                            MAIS ESCOLHIDO
+                        </span>
+                        <h4 class="fw-bold texto-grande text-black mb-3">TRIMESTRAL</h4>
+                        <h2 class="fw-bold texto-grande text-black">R$ 209,90<i style="font-size: small;"> 69,97/mês</i></h2    >
+                        <ul class="list-unstyled texto-pequeno mb-5 text-black">
+                            <li>
+                                <i class="bi bi-check-lg"></i> 
+                                Preço mensal reduzido
+                            </li>
+                            <li>
+                                <i class="bi bi-check-lg"></i> 
+                                Sem taxas
+                            </li>
+                            <li>
+                                <i class="bi bi-check-lg"></i> 
+                                Foco no projeto
+                            </li>
+                        </ul>
+                        <div class="d-flex justify-content-center">
+                            <a class="btn btn-plano-inv fw-bold w-75" href="#">QUERO ESTE</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="d-flex flex-column text-start rounded-3 card-plano p-4">
+                        <h4 class="fw-bold texto-grande text-light mb-3">MENSAL</h4>
+                        <h2 class="fw-bold texto-grande text-light">R$ 718,90<i style="font-size: small; color: #A8AFA2;"> 59,90/mês</i></h2    >
+                        <ul class="list-unstyled texto-pequeno mb-5" style="color: #A8AFA2;">
+                            <li>
+                                <i class="bi bi-check-lg"></i> 
+                                Preço mensal muito reduzido
+                            </li>
+                            <li>
+                                <i class="bi bi-check-lg"></i> 
+                                Sem taxas
+                            </li>
+                            <li>
+                                <i class="bi bi-check-lg"></i> 
+                                Foco total em você
+                            </li>
+                        </ul>
+                        <div class="d-flex justify-content-center">
+                            <a class="btn btn-plano fw-bold w-75" href="#">QUERO ESTE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <footer class="border-top border-dark mb-5">
         <div class="container">
-            <div class="container-fluid">
-                <div class="d-flex flex-column">
-                    <div class="mt-5 mb-4">
-                        <a class="navbar-brand fw-bold texto-grande" href="index.html">
-                                <span style="color: white;">ACADEMIA <span style="color: #84D63A;">FÁBRICA</span></span>
-                            </a>
-                    </div>
-                    <div class="row row-cols-1 row-cols-md-3 g-3 texto-pequeno">
+            <div class="mt-5 mb-4">
+                <a class="navbar-brand fw-bold texto-grande" href="index.html">
+                        <span style="color: white;">ACADEMIA <span style="color: #84D63A;">FÁBRICA</span></span>
+                    </a>
+            </div>
+            <div class="row row-cols-1 row-cols-md-3 g-3 texto-pequeno">
 
-                        <div>
-                            <h3 class="text-light">Sobre</h3>
-                            <ul>
-                                <li>
-                                    <a href="#" class="text-success">Sobre a Fábrica</a>
-                                </li>
-                                <li>
-                                    <a href="#" class="text-success">Corporativo</a>
-                                </li>
-                                <li>
-                                    <a href="#" class="text-success">Trabalhe Conosco</a>
-                                </li>
-                                <li>
-                                    <a href="#" class="text-success">Contato</a>
-                                </li>
-                                <li>
-                                    <a href="#" class="text-success">FAQ</a>
-                                </li>
-                            </ul>
-                        </div>
+                <div class="col">
+                    <h3 class="text-light">Sobre</h3>
+                    <ul>
+                        <li>
+                            <a href="#">Sobre a Fábrica</a>
+                        </li>
+                        <li>
+                            <a href="#">Corporativo</a>
+                        </li>
+                        <li>
+                            <a href="#">Trabalhe Conosco</a>
+                        </li>
+                        <li>
+                            <a href="#">Contato</a>
+                        </li>
+                        <li>
+                            <a href="#">FAQ</a>
+                        </li>
+                    </ul>
+                </div>
 
 
-                        <div>
-                            <h3 class="text-light">Políticas e Documentos</h3>
-                            <ul>
-                                <li>
-                                    <a href="#" class="text-success">Política de Privacidade</a>
-                                </li>
-                                <li>
-                                    <a href="#" class="text-success">Política de Cookies</a>
-                                </li>
-                                <li>
-                                    <a href="#" class="text-success">Política de Segurança da Informação</a>
-                                </li>
-                            </ul>
-                        </div>
+                <div class="col">
+                    <h3 class="text-light">Políticas e Documentos</h3>
+                    <ul>
+                        <li>
+                            <a href="#">Política de Privacidade</a>
+                        </li>
+                        <li>
+                            <a href="#">Política de Cookies</a>
+                        </li>
+                        <li>
+                            <a href="#">Política de Segurança da Informação</a>
+                        </li>
+                    </ul>
+                </div>
 
-                        <div>
-                            <h3 class="text-light mb-3">Redes Sociais</h3>
-                            <a class="btn btn-primary me-2" href="#"><i class="bi bi-facebook"></i></a>
-                            <a class="btn btn-secondary text-light me-2" href="#"><i class="bi bi-instagram"></i></a>
-                            <a class="btn btn-success text-light me-2" href="#"><i class="bi bi-whatsapp"></i></a>
-                            <a class="btn btn-danger text-light" href="#"><i class="bi bi-youtube"></i></a>
-                        </div>
-                    </div>
+                <div class="col">
+                    <h3 class="text-light mb-3">Redes Sociais</h3>
+                    <a class="btn btn-primary me-2" href="#"><i class="bi bi-facebook"></i></a>
+                    <a class="btn btn-secondary text-light me-2" href="#"><i class="bi bi-instagram"></i></a>
+                    <a class="btn btn-success text-light me-2" href="#"><i class="bi bi-whatsapp"></i></a>
+                    <a class="btn btn-danger text-light" href="#"><i class="bi bi-youtube"></i></a>
                 </div>
             </div>
         </div>
