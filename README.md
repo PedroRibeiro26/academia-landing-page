@@ -2,12 +2,12 @@
 
 Landing page responsiva para academia, criada como **modelo de demonstração**. O foco é apresentar a academia, mostrar os planos e levar o visitante para o WhatsApp em um clique.
 
-🔗 **Acesse o site:** [exemplolanding.vercel.app](https://exemplolanding.vercel.app)
+ **Acesse o site:** [exemplolanding.vercel.app](https://exemplolanding.vercel.app)
 
 ---
 
 
-## ✨ Seções da página
+##  Seções da página
 
 - **Cabeçalho fixo** com logo e menu de navegação (Planos e Onde estamos)
 - **Hero** com chamada principal e botões para marcar aula experimental e ver os planos
@@ -17,7 +17,7 @@ Landing page responsiva para academia, criada como **modelo de demonstração**.
 - **Mapa** da localização incorporado (Google Maps)
 - **Rodapé** com links institucionais e redes sociais
 
-## 💬 Integração com WhatsApp
+##  Integração com WhatsApp
 
 Os botões de ação abrem uma conversa no WhatsApp com a **mensagem já preenchida**:
 
@@ -26,13 +26,13 @@ Os botões de ação abrem uma conversa no WhatsApp com a **mensagem já preench
 
 Isso reduz o atrito para o visitante e facilita o atendimento.
 
-## 📱 Responsividade
+##  Responsividade
 
 O layout se adapta a computador, tablet e celular usando o grid e os componentes do Bootstrap 5. No celular, o menu do cabeçalho vira um botão que abre e fecha.
 
 ---
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 - **HTML5**: estrutura semântica da página
 - **CSS3**: estilização personalizada (`style.css`)
@@ -43,7 +43,7 @@ O layout se adapta a computador, tablet e celular usando o grid e os componentes
 
 ---
 
-## 📂 Estrutura do projeto
+##  Estrutura do projeto
 
 ```
 academia-landing-page/
@@ -53,7 +53,7 @@ academia-landing-page/
 └── README.md
 ```
 
-## 🚀 Como executar localmente
+##  Como executar localmente
 
 1. Clone o repositório:
 
@@ -73,11 +73,11 @@ Não é preciso instalar nada: o Bootstrap é carregado por CDN.
 
 ---
 
-## ⚠️ Observação
+##  Observação
 
 Este projeto é um **modelo de demonstração**. Nome da academia, preços, horários, telefones, e-mail, endereço e número do WhatsApp são **fictícios** e devem ser substituídos pelos dados reais do cliente.
 
-## 🎯 Objetivo
+##  Objetivo
 
 Praticar a construção de uma landing page completa e responsiva com HTML, CSS e Bootstrap, com foco em conversão (botões de WhatsApp) e publicação em produção.
 
